@@ -35,7 +35,7 @@ jobs:
     needs: [setup]
     runs-on: gha-runner-crocogallery
     container:
-      image: ghcr.io/crocodile-cesm/crocontainer:latest
+      image: ghcr.io/crocodile-cesm/crocodashcontainer:latest
       options: --pull always
     strategy:
       fail-fast: false
