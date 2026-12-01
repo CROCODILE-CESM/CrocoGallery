@@ -17,15 +17,18 @@ project:
 
     - file: crocodash/index.md
       children:
-        - file: crocodash/tutorial-ocn.ipynb
-          title: Getting Started
-          children:
-            - file: crocodash/tutorial-ocn-wav.ipynb
-              title: Ocean + Waves
-            - file: crocodash/tutorial-ocn-wav-ice.ipynb
-              title: Ocean + Waves + Sea Ice
+        - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/walkthrough.html
+          title: "Start here: CrocoDash walkthrough ↗"
         - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/index.html
-          title: CrocoDash User Guide ↗
+          title: "CrocoDash: Advanced ↗"
+        - title: Real cases on Derecho
+          children:
+            - file: crocodash/tutorial-ocn.ipynb
+              title: Ocean only
+            - file: crocodash/tutorial-ocn-wav.ipynb
+              title: Ocean + waves
+            - file: crocodash/tutorial-ocn-wav-ice.ipynb
+              title: Ocean + waves + sea ice
         - title: Advanced
           children:
             - file: crocodash/advanced/interior_obc_segments.ipynb
