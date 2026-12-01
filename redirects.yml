@@ -1,0 +1,9 @@
+# Retired gallery pages: old page path (relative to the site root) -> where the content lives now.
+# tools/write_redirects.py writes a redirect page at <built site>/<old path>/index.html for each.
+# Keep this a flat list of "old/path: url" lines; the script reads it without a YAML library.
+crocodash/grids: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/1_grids.html
+crocodash/bathymetry: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/1b_bathymetry.html
+crocodash/case-setup: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/2_case_setup.html
+crocodash/configure-forcings: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/3a_configure_forcings.html
+crocodash/process-forcings: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/3b_process_forcings.html
+crocodash/advanced/cli-workflow: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/cli.html

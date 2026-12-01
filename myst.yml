@@ -24,21 +24,17 @@ project:
               title: Ocean + Waves
             - file: crocodash/tutorial-ocn-wav-ice.ipynb
               title: Ocean + Waves + Sea Ice
-        - file: crocodash/grids.ipynb
-        - file: crocodash/bathymetry.ipynb
-        - file: crocodash/case_setup.ipynb
-        - file: crocodash/configure_forcings.ipynb
-        - file: crocodash/process_forcings.ipynb
+        - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/index.html
+          title: CrocoDash User Guide ↗
         - title: Advanced
           children:
-            - file: crocodash/advanced/nesting_demo.ipynb
             - file: crocodash/advanced/interior_obc_segments.ipynb
-            - file: crocodash/advanced/cli_workflow.md
         - title: Use Cases
           children:
             - file: crocodash/use_cases/three_boundary_from_t232.ipynb
             - file: crocodash/use_cases/three_boundary.ipynb
             - file: crocodash/use_cases/mom6_cice_antarctica.ipynb
+            - file: crocodash/advanced/nesting_demo.ipynb
         - file: crocodash/projects/index.md
           title: Projects
           children:
