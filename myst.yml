@@ -17,10 +17,10 @@ project:
 
     - file: crocodash/index.md
       children:
-        - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/walkthrough.html
-          title: "Start here: CrocoDash walkthrough ↗"
-        - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/for_users/index.html
-          title: "CrocoDash: Advanced ↗"
+        - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/get_started/demo.html
+          title: "Start here: CrocoDash demo ↗"
+        - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/how_to/index.html
+          title: "CrocoDash: How-to guides ↗"
         - title: Real cases on Derecho
           children:
             - file: crocodash/tutorial-ocn.ipynb
