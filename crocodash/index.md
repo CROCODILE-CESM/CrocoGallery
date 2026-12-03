@@ -11,7 +11,7 @@ description: The Python toolkit for configuring and deploying regional MOM6 ocea
     From grid generation to boundary conditions, all in one place.
   </p>
   <div class="cd-hero__actions">
-    <a class="cd-btn cd-btn--primary" href="tutorial-ocn.ipynb">Get Started →</a>
+    <a class="cd-btn cd-btn--primary" href="https://crocodile-cesm.github.io/CrocoDash/pr-425/get_started/demo.html">Get Started ↗</a>
     <a class="cd-btn cd-btn--outline" href="https://github.com/CROCODILE-CESM/CrocoDash">GitHub ↗</a>
   </div>
 </div>
@@ -41,13 +41,17 @@ description: The Python toolkit for configuring and deploying regional MOM6 ocea
 ## Explore the Content
 
 <div class="cd-nav-cards">
-  <a class="cd-nav-card" href="tutorial-ocn.ipynb">
-    <h3>Tutorial</h3>
-    <p>End-to-end walkthrough from installation to a running regional model.</p>
+  <a class="cd-nav-card" href="https://crocodile-cesm.github.io/CrocoDash/pr-425/get_started/demo.html">
+    <h3>Start here</h3>
+    <p>The CrocoDash demo ↗: build a small case step by step, with every output shown.</p>
   </a>
-  <a class="cd-nav-card" href="configure_forcings.ipynb">
-    <h3>Step-by-Step Notebooks</h3>
-    <p>Deep dives into each workflow step: grids, bathymetry, case setup, forcings, and coupling (BGC, CICE).</p>
+  <a class="cd-nav-card" href="tutorial-ocn.ipynb">
+    <h3>Real cases on Derecho</h3>
+    <p>A real domain with GEBCO and GLORYS, built and run: ocean only, + waves, + sea ice.</p>
+  </a>
+  <a class="cd-nav-card" href="https://crocodile-cesm.github.io/CrocoDash/pr-425/how_to/index.html">
+    <h3>How do I…?</h3>
+    <p>CrocoDash docs ↗: domain, case setup, forcings and the command line, in depth.</p>
   </a>
   <a class="cd-nav-card" href="use_cases/three_boundary.ipynb">
     <h3>Use Cases</h3>

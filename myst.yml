@@ -17,28 +17,27 @@ project:
 
     - file: crocodash/index.md
       children:
-        - file: crocodash/tutorial-ocn.ipynb
-          title: Getting Started
+        - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/get_started/demo.html
+          title: "Start here: CrocoDash demo ↗"
+        - url: https://crocodile-cesm.github.io/CrocoDash/pr-425/how_to/index.html
+          title: "CrocoDash: How-to guides ↗"
+        - title: Real cases on Derecho
           children:
+            - file: crocodash/tutorial-ocn.ipynb
+              title: Ocean only
             - file: crocodash/tutorial-ocn-wav.ipynb
-              title: Ocean + Waves
+              title: Ocean + waves
             - file: crocodash/tutorial-ocn-wav-ice.ipynb
-              title: Ocean + Waves + Sea Ice
-        - file: crocodash/grids.ipynb
-        - file: crocodash/bathymetry.ipynb
-        - file: crocodash/case_setup.ipynb
-        - file: crocodash/configure_forcings.ipynb
-        - file: crocodash/process_forcings.ipynb
+              title: Ocean + waves + sea ice
         - title: Advanced
           children:
-            - file: crocodash/advanced/nesting_demo.ipynb
             - file: crocodash/advanced/interior_obc_segments.ipynb
-            - file: crocodash/advanced/cli_workflow.md
         - title: Use Cases
           children:
             - file: crocodash/use_cases/three_boundary_from_t232.ipynb
             - file: crocodash/use_cases/three_boundary.ipynb
             - file: crocodash/use_cases/mom6_cice_antarctica.ipynb
+            - file: crocodash/advanced/nesting_demo.ipynb
         - file: crocodash/projects/index.md
           title: Projects
           children:

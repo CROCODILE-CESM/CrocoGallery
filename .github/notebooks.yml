@@ -7,11 +7,6 @@ run:
   - crocodash/tutorial-ocn.ipynb             # process_forcings() cell tagged ci-skip
   - crocodash/tutorial-ocn-wav.ipynb         # process_forcings() cell tagged ci-skip
   - crocodash/tutorial-ocn-wav-ice.ipynb     # process_forcings() cell tagged ci-skip; CI runs tutorial-ocn-wav first for its grid
-  - crocodash/grids.ipynb                    # widget + polar-projection cells tagged ci-skip
-  - crocodash/bathymetry.ipynb               # TopoEditor widget cell tagged ci-skip
-  - crocodash/case_setup.ipynb               # Case() construction cells tagged ci-skip; registry-discovery cells run
-  - crocodash/configure_forcings.ipynb       # configure_forcings() calls tagged ci-skip; ProductRegistry cells run
-  - crocodash/process_forcings.ipynb         # process_forcings() cells tagged ci-skip; Section 2 is markdown-only
   - crocodash/use_cases/three_boundary_from_t232.ipynb
 
 skip:

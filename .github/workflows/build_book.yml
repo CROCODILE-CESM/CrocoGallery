@@ -50,6 +50,8 @@ jobs:
             crocodash/use_cases/*.ipynb
       - name: Build HTML Assets
         run: jupyter-book build --html
+      - name: Add redirect pages for retired gallery pages
+        run: python tools/write_redirects.py _build/html
       - name: Upload files PR
         if: github.event_name == 'pull_request'
         uses: peaceiris/actions-gh-pages@v3
@@ -64,7 +66,7 @@ jobs:
         with:
           message: |
             📄 Preview your docs here:
-            👉 https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/pr-${{ github.event.number }}/index.html
+            👉 https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/pr-${{ github.event.number }}/
       - name: Upload files to main
         if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
         uses: peaceiris/actions-gh-pages@v3
