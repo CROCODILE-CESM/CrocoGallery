@@ -6,4 +6,4 @@ crocodash/bathymetry: https://crocodile-cesm.github.io/CrocoDash/pr-425/how_to/d
 crocodash/case-setup: https://crocodile-cesm.github.io/CrocoDash/pr-425/how_to/create_case.html
 crocodash/configure-forcings: https://crocodile-cesm.github.io/CrocoDash/pr-425/how_to/forcings.html
 crocodash/process-forcings: https://crocodile-cesm.github.io/CrocoDash/pr-425/how_to/forcings.html
-crocodash/advanced/cli-workflow: https://crocodile-cesm.github.io/CrocoDash/pr-425/get_started/own_domain.html
+crocodash/advanced/cli-workflow: https://crocodile-cesm.github.io/CrocoDash/pr-425/reference/cli.html
