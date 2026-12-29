@@ -8,39 +8,6 @@
     <loc>http://pre.render/crocodash</loc>
   </url>
   <url>
-    <loc>http://pre.render/crocodash/tutorial-ocn</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/tutorial-ocn-wav</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/tutorial-ocn-wav-ice</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/grids</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/bathymetry</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/case-setup</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/configure-forcings</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/process-forcings</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/advanced/nesting-demo</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/advanced/interior-obc-segments</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/crocodash/advanced/cli-workflow</loc>
-  </url>
-  <url>
     <loc>http://pre.render/crocodash/use-cases/three-boundary-from-t232</loc>
   </url>
   <url>

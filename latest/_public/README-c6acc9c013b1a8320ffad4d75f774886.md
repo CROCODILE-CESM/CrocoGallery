@@ -22,7 +22,7 @@
     <p class="croco-hub-card__desc">
       Configure and deploy regional MOM6 ocean models. Grid generation, boundary conditions, forcing data, and coupling through the CESM. All in one Python toolkit.
     </p>
-    <span class="croco-hub-card__cta">Tutorials, features, use cases →</span>
+    <span class="croco-hub-card__cta">Use cases and projects →</span>
   </a>
   <a class="croco-hub-card" href="mom6_tools.md">
     <div class="croco-hub-card__icon">📊</div>
