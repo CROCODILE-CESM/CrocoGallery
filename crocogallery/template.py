@@ -34,7 +34,7 @@ def find_template_asset(name):
     """Locate a loose template asset anywhere under the gallery root.
 
     Searched rather than derived from a notebook's parent directory: the
-    assets and the tutorial notebook do not necessarily live in the same
+    assets and the template notebooks do not necessarily live in the same
     folder, and deriving the location silently breaks when either moves.
     """
     matches = [
