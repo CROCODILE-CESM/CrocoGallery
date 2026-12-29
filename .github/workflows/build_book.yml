@@ -19,11 +19,11 @@ permissions:
   pages: write
   id-token: write
   pull-requests: write
-# A newer push to the same PR cancels the build it replaces. Runs for different
-# PRs go ahead together; publish_gh_pages.sh retries when their pushes collide.
+# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
+# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: book-${{ github.event_name }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: 'pages'
+  cancel-in-progress: false
 jobs:
   deploy:
     environment:
@@ -50,11 +50,14 @@ jobs:
             crocodash/use_cases/*.ipynb
       - name: Build HTML Assets
         run: jupyter-book build --html
-      - name: Publish PR preview to gh-pages
+      - name: Upload files PR
         if: github.event_name == 'pull_request'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: .github/scripts/publish_gh_pages.sh "pr-${{ github.event.number }}" _build/html
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: _build/html
+          destination_dir: pr-${{ github.event.number }}
       - name: Comment PR with preview link
         if: github.event_name == 'pull_request'
         uses: marocchino/sticky-pull-request-comment@v2
@@ -62,8 +65,11 @@ jobs:
           message: |
             📄 Preview your docs here:
             👉 https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/pr-${{ github.event.number }}/index.html
-      - name: Publish main to gh-pages
+      - name: Upload files to main
         if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: .github/scripts/publish_gh_pages.sh latest _build/html
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: _build/html
+          destination_dir: latest
