@@ -17,6 +17,8 @@ project:
 
     - file: crocodash/index.md
       children:
+        - title: CrocoDash Docs
+          url: https://crocodile-cesm.github.io/CrocoDash/latest/
         - title: Use Cases
           children:
             - file: crocodash/use_cases/three_boundary_from_t232.ipynb
@@ -65,8 +67,11 @@ site:
     favicon: static/crocodile.png
     style: static/custom.css
   template: book-theme
-  # Version menu in the top bar. Each frozen copy keeps the menu it was built with.
+  # Top bar: a link to the CrocoDash docs, then the version menu. Each frozen copy
+  # keeps the menu it was built with.
   nav:
+    - title: CrocoDash Docs
+      url: https://crocodile-cesm.github.io/CrocoDash/latest/
     - title: Versions
       children:
         - title: Latest
