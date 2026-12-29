@@ -1,6 +1,6 @@
 ---
 title: CrocoDash Projects
-description: Standalone CrocoDash projects. The tutorials teach the tools; each project is one sample problem to solve on a region of your own.
+description: Standalone CrocoDash projects. The CrocoDash docs teach the tools; each project is one sample problem to solve on a region of your own.
 ---
 
 # CrocoDash Projects

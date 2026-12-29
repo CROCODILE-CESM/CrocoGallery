@@ -42,11 +42,11 @@ description: The Python toolkit for configuring and deploying regional MOM6 ocea
 
 <div class="cd-nav-cards">
   <a class="cd-nav-card" href="https://crocodile-cesm.github.io/CrocoDash/latest/get_started/tutorial.html">
-    <h3>Tutorial</h3>
+    <h3>Tutorial (CrocoDash docs) ↗</h3>
     <p>End-to-end walkthrough from installation to a running regional model.</p>
   </a>
   <a class="cd-nav-card" href="https://crocodile-cesm.github.io/CrocoDash/latest/how_to/index.html">
-    <h3>Step-by-Step Notebooks</h3>
+    <h3>How-To Guides (CrocoDash docs) ↗</h3>
     <p>Deep dives into each workflow step: grids, bathymetry, case setup, forcings, and coupling (BGC, CICE).</p>
   </a>
   <a class="cd-nav-card" href="use_cases/three_boundary.ipynb">
