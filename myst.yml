@@ -82,3 +82,13 @@ site:
     favicon: static/crocodile.png
     style: static/custom.css
   template: book-theme
+  # Version menu in the top bar. Each frozen copy keeps the menu it was built with.
+  nav:
+    - title: Versions
+      children:
+        - title: Latest
+          url: https://crocodile-cesm.github.io/CrocoGallery/latest/
+        - title: 2026 workshop (CrocoDash v1.0)
+          url: https://crocodile-cesm.github.io/CrocoGallery/workshop_2026/
+        - title: 2025 workshop
+          url: https://crocodile-cesm.github.io/CrocoGallery/workshop_2025/
