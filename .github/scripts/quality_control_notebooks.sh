@@ -4,9 +4,6 @@
 # are listed in GLADE_EXCEPTIONS below.
 
 GLADE_EXCEPTIONS=(
-  "crocodash/configure_forcings.ipynb"   # Derecho-specific note cells (TPXO/CHL/GLOFAS/MARBL default paths)
-  "crocodash/advanced/nesting_demo.ipynb"
-  "crocodash/tutorial-ocn-wav-ice.ipynb"   # Commented-out example CICE restart/grid paths on GLADE
   "crocodash/projects"   # Workshop project briefs; participant-specific /glade paths are expected
   "crocodash/use_cases"
   "crococamp"          # CrocoCamp notebooks are NCAR-specific; /glade paths are expected
