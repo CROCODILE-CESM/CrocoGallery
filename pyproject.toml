@@ -12,4 +12,4 @@ where = ["."]
 include = ["crocogallery*"]
 
 [tool.setuptools.package-data]
-crocogallery = ["known_paths.json"]
+crocogallery = ["known_paths.json", "templates/*"]
