@@ -26,7 +26,7 @@ DEFAULT_TEMPLATE_NOTEBOOK_ID = "crocodash.projects.ocean_only"
 # which seds these sentinels into real directories) gets them injected.
 SENTINEL_VALUES = {"Checkout", "fill_in_id", "fill_in_cd"}
 
-# Loose template files that live in the gallery next to the notebooks.
+# Loose template files in crocogallery/templates/.
 TEMPLATE_ASSETS = {"pbs": "submit_forcings.pbs", "yaml": "starter_case.yaml"}
 
 
